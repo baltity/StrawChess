@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+.env
+*.log
+.DS_Store
+backend/data/users.json
+backend/data/games.json
+.vite/
+*.local
